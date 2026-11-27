@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crăciun fericit! 🎄</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;overflow:hidden;font-family:Georgia,serif;color:#fff;background:radial-gradient(ellipse at bottom,#183d35 0%,#09251f 48%,#061713 100%);display:grid;place-items:center}
+.card{position:relative;z-index:2;text-align:center;width:min(90%,520px);padding:48px 28px;border:1px solid #d9bd78;border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035));box-shadow:0 20px 70px #0008;backdrop-filter:blur(5px)}
+.kicker{font:12px Arial,sans-serif;letter-spacing:5px;text-transform:uppercase;color:#e8d49b}
+h1{font-size:clamp(42px,10vw,66px);font-weight:normal;margin:18px 0 12px;color:#f5e7bf;text-shadow:0 0 24px #e6c77a66}
+.tree{font-size:86px;line-height:1.2;filter:drop-shadow(0 0 18px #f5d77b55);animation:sway 3s ease-in-out infinite}
+p{font-size:19px;line-height:1.65;color:#f4eee0;margin:16px auto 0;max-width:390px}
+.signature{margin-top:28px;color:#e8d49b;font-style:italic;font-size:18px}
+.star{position:absolute;color:#f8e8b2;animation:twinkle 2.5s infinite alternate}
+.snow{position:fixed;top:-12px;color:#fff;opacity:.8;pointer-events:none;z-index:1;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@keyframes twinkle{to{opacity:.25;transform:scale(.7)}}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+</style>
+</head>
+<body>
+<div class="star" style="top:12%;left:12%;font-size:22px">✦</div>
+<div class="star" style="top:19%;right:13%;font-size:16px;animation-delay:1s">✧</div>
+<div class="star" style="bottom:13%;left:18%;font-size:18px;animation-delay:.6s">✦</div>
+<main class="card">
+  <div class="kicker">Sărbători cu bucurie</div>
+  <div class="tree">🎄</div>
+  <h1>Crăciun fericit!</h1>
+  <p>Fie ca magia Crăciunului să-ți umple casa de liniște, inima de bucurie și fiecare zi de momente frumoase alături de cei dragi. ✨</p>
+  <div class="signature">Cu drag, sărbători fericite! ❤️</div>
+</main>
+<script>
+for(let i=0;i<55;i++){const s=document.createElement('div');s.className='snow';s.textContent=Math.random()>.5?'❄':'·';s.style.left=Math.random()*100+'vw';s.style.fontSize=(8+Math.random()*16)+'px';s.style.animationDuration=(6+Math.random()*10)+'s';s.style.animationDelay=(-Math.random()*15)+'s';document.body.appendChild(s)}
+</script>
+</body></html>
